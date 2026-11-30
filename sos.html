@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+<!-- ================= Emergency SOS Section ================= -->
+
+<section class="sos-section" id="sos">
+
+    <span class="badge">
+        🚨 Emergency SOS
+    </span>
+
+    <h2>Emergency SOS</h2>
+
+    <p class="sos-description">
+        If you are in immediate danger, press the <strong>SOS</strong> button.
+        You will first be asked to confirm before a 5-second countdown begins.
+        On supported mobile devices, this will open the emergency dialer (112).
+    </p>
+
+    <!-- SOS Button -->
+    <button id="sosBtn" class="sos-btn">
+        🚨 SOS
+    </button>
+
+    <!-- Countdown -->
+    <h3 id="countdown"></h3>
+
+    <!-- Action Buttons -->
+    <div class="sos-actions">
+
+        <a href="tel:112" class="call-btn">
+            📞 Call 112
+        </a>
+
+        <button id="cancelBtn" type="button">
+            ❌ Cancel
+        </button>
+
+        <button id="locationBtn" type="button">
+            📍 My Location
+        </button>
+
+    </div>
+
+    <!-- Location / Status -->
+    <p id="status"></p>
+
+    <!-- Information -->
+    <small class="sos-note">
+        ⚠️ Use the SOS feature only during genuine emergencies.
+        Emergency services should never be contacted as a prank.
+    </small>
+
+</section>
+    
+<script src="./script.js"></script>
+</body>
+</html>

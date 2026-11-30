@@ -1,0 +1,6 @@
+<a href="./resources/first-aid-guide.pdf"
+   download
+   class="download-btn">
+   <i class="fa-solid fa-download"></i>
+   Download
+</a>
